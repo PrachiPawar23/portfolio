@@ -13,7 +13,7 @@ interface ProjectsSectionProps {
   activeCategory: ProjectCategory;
   onCategoryChange: (category: ProjectCategory) => void;
   mediaByProject: Record<string, ProjectMediaItem[]>;
-  onSelectProject: (project: ProjectItem, startWithUpload?: boolean) => void;
+  onSelectProject: (project: ProjectItem) => void;
 }
 
 const CATEGORIES: ProjectCategory[] = [
@@ -83,7 +83,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
               Selected Projects
             </h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#94a3b8]">
-              Filter by domain or featured topic tag. Open any project to view highlights or attach screenshots and demo videos.
+              Filter by domain or featured topic tag. Open any project to view highlights, screenshots, and demo videos.
             </p>
           </div>
 
@@ -162,11 +162,11 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
             return (
               <article
                 key={project.id}
-                onClick={() => onSelectProject(project, false)}
+                onClick={() => onSelectProject(project)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    onSelectProject(project, false);
+                    onSelectProject(project);
                   }
                 }}
                 tabIndex={0}
@@ -273,17 +273,9 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                           </span>
                         </span>
                       ) : (
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            onSelectProject(project, true);
-                          }}
-                          className="inline-flex items-center gap-1.5 text-[#94a3b8] hover:text-cyan-300 transition-colors whitespace-nowrap"
-                        >
-                          <ImagePlus className="h-3.5 w-3.5" />
-                          <span>Add media</span>
-                        </button>
+                        <span className="text-[#7f90a8] whitespace-nowrap">
+                          View details
+                        </span>
                       )}
                     </div>
                   </div>

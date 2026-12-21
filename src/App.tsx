@@ -26,17 +26,11 @@ import {
   ProjectItem,
   ProjectMediaItem,
 } from './data/portfolio';
-import {
-  deleteMediaItem,
-  loadAllMedia,
-  saveExternalMedia,
-  saveUploadedMedia,
-} from './utils/mediaStore';
+import { loadAllMedia } from './utils/mediaStore';
 
 export default function App() {
   const [mediaList, setMediaList] = useState<ProjectMediaItem[]>([]);
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
-  const [openProjectUploader, setOpenProjectUploader] = useState(false);
   const [activeProjectCategory, setActiveProjectCategory] =
     useState<ProjectCategory>('All');
   const [activeCredentialTab, setActiveCredentialTab] =
@@ -65,8 +59,7 @@ export default function App() {
     return map;
   }, [mediaList]);
 
-  const handleSelectProject = (project: ProjectItem, startWithUpload = false) => {
-    setOpenProjectUploader(startWithUpload);
+  const handleSelectProject = (project: ProjectItem) => {
     setSelectedProject(project);
   };
 
@@ -88,46 +81,9 @@ export default function App() {
     if (item.actionType === 'project' && item.targetId) {
       const target = PROJECTS.find((p) => p.id === item.targetId);
       if (target) {
-        handleSelectProject(target, false);
+        handleSelectProject(target);
       }
     }
-  };
-
-  const handleUploadFiles = async (
-    projectId: string,
-    files: FileList,
-    caption?: string
-  ) => {
-    const added: ProjectMediaItem[] = [];
-    for (const file of Array.from(files)) {
-      if (!file.type.startsWith('image/') && !file.type.startsWith('video/')) {
-        continue;
-      }
-      const saved = await saveUploadedMedia(projectId, file, undefined, caption);
-      added.push(saved);
-    }
-    if (added.length === 0) {
-      throw new Error('No supported image or video files selected.');
-    }
-    setMediaList((prev) => [...prev, ...added]);
-  };
-
-  const handleAddExternalUrl = async (
-    projectId: string,
-    url: string,
-    title: string,
-    caption?: string
-  ) => {
-    const saved = await saveExternalMedia(projectId, url, title, caption);
-    setMediaList((prev) => [...prev, saved]);
-  };
-
-  const handleDeleteMedia = async (item: ProjectMediaItem) => {
-    await deleteMediaItem(item.id);
-    if (item.isLocalUpload && item.src.startsWith('blob:')) {
-      URL.revokeObjectURL(item.src);
-    }
-    setMediaList((prev) => prev.filter((m) => m.id !== item.id));
   };
 
   return (
@@ -167,14 +123,7 @@ export default function App() {
             ...(selectedProject.defaultMedia || []),
             ...(mediaByProject[selectedProject.id] || []),
           ]}
-          initialShowUpload={openProjectUploader}
-          onClose={() => {
-            setSelectedProject(null);
-            setOpenProjectUploader(false);
-          }}
-          onUploadFiles={handleUploadFiles}
-          onAddExternalUrl={handleAddExternalUrl}
-          onDeleteMedia={handleDeleteMedia}
+          onClose={() => setSelectedProject(null)}
         />
       )}
 
