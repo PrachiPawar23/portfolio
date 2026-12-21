@@ -285,7 +285,7 @@ export const FEATURED_SPOTLIGHTS: FeaturedSpotlightItem[] = [
   {
     id: 'spot-resume',
     typeLabel: 'Featured Document',
-    title: 'Resume — November 2026',
+    title: 'Resume',
     subtitle: 'Complete PDF covering IDfy engineering work, projects, credentials, and education.',
     meta: '2 Pages · PDF',
     actionType: 'resume',

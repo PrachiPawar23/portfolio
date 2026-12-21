@@ -37,7 +37,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ onClose }) => {
               id="resume-modal-title"
               className="font-display text-lg font-semibold text-[#eef2f7]"
             >
-              {PROFILE.name} — Resume (November 2026)
+              {PROFILE.name} — Resume
             </h2>
           </div>
 
