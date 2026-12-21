@@ -167,12 +167,14 @@ export interface AchievementItem {
   notable?: boolean;
 }
 
-export const RESUME_PDF_URL = '/assets/aistudio/Resume_November_2026_fa505057.pdf';
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
+export const RESUME_PDF_URL = publicAsset('assets/aistudio/Resume_November_2026_fa505057.pdf');
 
 export const PROFILE = {
   name: 'Prachi Minal Pawar',
   shortName: 'Prachi Pawar',
-  avatarUrl: '/assets/aistudio/17978398651452_f50047a2.png',
+  avatarUrl: publicAsset('assets/aistudio/17978398651452_f50047a2.png'),
   kicker: 'Software Engineer · Hyderabad, India',
   headline: 'Building resilient software, automation, and secure systems.',
   summary:
@@ -540,7 +542,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Live Defense Overview',
         caption:
           'System metrics dashboard tracking 42 active entities, average risk score, escalations, response time (0.50s), and D3 access restriction.',
-        src: '/assets/aistudio/id0_1_6a1cb0ff.jpeg',
+        src: publicAsset('assets/aistudio/id0_1_6a1cb0ff.jpeg'),
         isBuiltIn: true,
         createdAt: 1,
       },
@@ -551,7 +553,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'System Vision & Decision Pipeline',
         caption:
           '5-stage pipeline from Observation and Analysis through Assessment, autonomous Decision, and Explainable AI reasoning.',
-        src: '/assets/aistudio/id0_9_76a0c9a7.jpeg',
+        src: publicAsset('assets/aistudio/id0_9_76a0c9a7.jpeg'),
         isBuiltIn: true,
         createdAt: 2,
       },
@@ -562,7 +564,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'The Multi-Agent Ecosystem',
         caption:
           'Specialized agent architecture covering Observer, Intent, Temporal, Context, Trust, Risk, Attack Classifier, Defense, and Explanation agents.',
-        src: '/assets/aistudio/id0_10_4098304a.jpeg',
+        src: publicAsset('assets/aistudio/id0_10_4098304a.jpeg'),
         isBuiltIn: true,
         createdAt: 3,
       },
@@ -573,7 +575,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Traditional IDS Comparison & Stack',
         caption:
           'Comparison against rule-based IDS highlighting deep context, natural-language XAI, local-first privacy, and modern FastAPI/React 19/Tauri stack.',
-        src: '/assets/aistudio/id0_11_338cd4bc.jpeg',
+        src: publicAsset('assets/aistudio/id0_11_338cd4bc.jpeg'),
         isBuiltIn: true,
         createdAt: 4,
       },
@@ -584,7 +586,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Entity Risk & Device Information',
         caption:
           'High-risk entity dossier displaying 0.81 risk score, 0% trust, burst event rate, MAC address, and D3 Restrict Access control.',
-        src: '/assets/aistudio/id0_12_e7f95064.jpeg',
+        src: publicAsset('assets/aistudio/id0_12_e7f95064.jpeg'),
         isBuiltIn: true,
         createdAt: 5,
       },
@@ -595,7 +597,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Attack Classification & MITRE ATT&CK',
         caption:
           'Port Scan reconnaissance detection at 100% confidence mapped to MITRE ATT&CK T1046 & T1595 with evidence tags and TCP connection details.',
-        src: '/assets/aistudio/id0_2_af1b2109.jpeg',
+        src: publicAsset('assets/aistudio/id0_2_af1b2109.jpeg'),
         isBuiltIn: true,
         createdAt: 6,
       },
@@ -606,7 +608,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Enhanced Packet & Behavioral Analysis',
         caption:
           'Real-time packet inspection flagging suspicious port access (305-byte avg frame) alongside burst frequency and inferred automation intent.',
-        src: '/assets/aistudio/id0_3_d1bf03d4.jpeg',
+        src: publicAsset('assets/aistudio/id0_3_d1bf03d4.jpeg'),
         isBuiltIn: true,
         createdAt: 7,
       },
@@ -617,7 +619,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Decision Timeline & Threat Intelligence',
         caption:
           'Chronological decision events paired with Trust Evolution (-100% drop) and Risk Progression charts from Level 1 to Level 3.',
-        src: '/assets/aistudio/id0_4_c3400a0a.jpeg',
+        src: publicAsset('assets/aistudio/id0_4_c3400a0a.jpeg'),
         isBuiltIn: true,
         createdAt: 8,
       },
@@ -628,7 +630,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Explainable AI Agent Analysis',
         caption:
           'Human-readable reasoning paragraph summarizing telemetry anomalies, temporal bursts, trust score, MITRE mapping, and recommended action.',
-        src: '/assets/aistudio/id0_5_0c370954.jpeg',
+        src: publicAsset('assets/aistudio/id0_5_0c370954.jpeg'),
         isBuiltIn: true,
         createdAt: 9,
       },
@@ -639,7 +641,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Recent Attack History & Distribution',
         caption:
           'Historical classification timeline paired with D0–D4 defense distribution bars and response action totals.',
-        src: '/assets/aistudio/id0_6_b2344c5e.jpeg',
+        src: publicAsset('assets/aistudio/id0_6_b2344c5e.jpeg'),
         isBuiltIn: true,
         createdAt: 10,
       },
@@ -650,7 +652,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Attack History Details & Entity Insights',
         caption:
           'Detailed mac spoofing alert entry, key indicators, monitoring duration, and decision frequency metrics.',
-        src: '/assets/aistudio/id0_7_553a47ae.jpeg',
+        src: publicAsset('assets/aistudio/id0_7_553a47ae.jpeg'),
         isBuiltIn: true,
         createdAt: 11,
       },
@@ -661,7 +663,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Low-Risk Trusted Entity Monitoring',
         caption:
           'Healthy baseline view confirming normal UDP traffic (0.17 risk score, 100% stable trust evolution, D0 Ignore action).',
-        src: '/assets/aistudio/id0_8_969d1676.jpeg',
+        src: publicAsset('assets/aistudio/id0_8_969d1676.jpeg'),
         isBuiltIn: true,
         createdAt: 12,
       },
@@ -704,7 +706,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Full Platform Walkthrough',
         caption:
           'End-to-end demo covering landing page, login with OTP & reCAPTCHA, budget dashboard, project CRUD, documents, calendar, PDF report export, audit logs, organogram, and RBAC Account Center.',
-        src: '/assets/aistudio/id1v_1_ac1b783a.mp4',
+        src: publicAsset('assets/aistudio/id1v_1_ac1b783a.mp4'),
         isBuiltIn: true,
         createdAt: 1,
       },
@@ -715,7 +717,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Component-wise Budget Dashboard',
         caption:
           'Visual analytics comparing Total Cost, Total Spent, and Remaining Budget across university project components.',
-        src: '/assets/aistudio/id1_5_d048ad5c.jpg',
+        src: publicAsset('assets/aistudio/id1_5_d048ad5c.jpg'),
         isBuiltIn: true,
         createdAt: 2,
       },
@@ -726,7 +728,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Admin Home Overview',
         caption:
           'Central hub showing live project counts per component alongside Recently Created and Recently Updated tables.',
-        src: '/assets/aistudio/id1_4_2e3b8329.jpg',
+        src: publicAsset('assets/aistudio/id1_4_2e3b8329.jpg'),
         isBuiltIn: true,
         createdAt: 3,
       },
@@ -737,7 +739,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Landing Page — SNDT x PM-USHA',
         caption:
           'Public landing hero introducing the university project tracking platform with light/dark theme switch and login access.',
-        src: '/assets/aistudio/id1_1_d018c2bf.jpg',
+        src: publicAsset('assets/aistudio/id1_1_d018c2bf.jpg'),
         isBuiltIn: true,
         createdAt: 4,
       },
@@ -748,7 +750,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Campuses & Development Team Footer',
         caption:
           'Campus directory across Juhu, Pune, Churchgate, Chandrapur, and Shrivardhan plus development team credits.',
-        src: '/assets/aistudio/id1_2_3277485f.jpg',
+        src: publicAsset('assets/aistudio/id1_2_3277485f.jpg'),
         isBuiltIn: true,
         createdAt: 5,
       },
@@ -759,7 +761,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Email OTP & reCAPTCHA Verification',
         caption:
           'Multi-step verification flow guarding admin and user dashboard access.',
-        src: '/assets/aistudio/id1_3_47b5bb82.jpg',
+        src: publicAsset('assets/aistudio/id1_3_47b5bb82.jpg'),
         isBuiltIn: true,
         createdAt: 6,
       },
@@ -770,7 +772,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'All Projects Catalog',
         caption:
           'Searchable, filterable project grid with program/component filters, sorting, and list/grid views.',
-        src: '/assets/aistudio/id1_6_7ca6ec59.jpg',
+        src: publicAsset('assets/aistudio/id1_6_7ca6ec59.jpg'),
         isBuiltIn: true,
         createdAt: 7,
       },
@@ -781,7 +783,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Project Center Explorer',
         caption:
           'Folder-based workspace grouping programs and component sub-directories.',
-        src: '/assets/aistudio/id1_7_2f63862e.jpg',
+        src: publicAsset('assets/aistudio/id1_7_2f63862e.jpg'),
         isBuiltIn: true,
         createdAt: 8,
       },
@@ -792,7 +794,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'PDF & Excel Report Generator',
         caption:
           'Configurable report exports for individual projects, components, or overall program summaries.',
-        src: '/assets/aistudio/id1_8_c33f9ee2.jpg',
+        src: publicAsset('assets/aistudio/id1_8_c33f9ee2.jpg'),
         isBuiltIn: true,
         createdAt: 9,
       },
@@ -803,7 +805,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'System Logs & Audit Trail',
         caption:
           'Chronological activity table tracking project updates, verification events, timestamps, and user actions.',
-        src: '/assets/aistudio/id1_9_d64dcb0b.jpg',
+        src: publicAsset('assets/aistudio/id1_9_d64dcb0b.jpg'),
         isBuiltIn: true,
         createdAt: 10,
       },
@@ -814,7 +816,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Interactive Organogram',
         caption:
           'Dynamic organizational hierarchy canvas with controls to add and delete committee positions.',
-        src: '/assets/aistudio/id1_10_0b107614.jpg',
+        src: publicAsset('assets/aistudio/id1_10_0b107614.jpg'),
         isBuiltIn: true,
         createdAt: 11,
       },
@@ -825,7 +827,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Account Center & Access Matrix',
         caption:
           'User administration with granular view, edit, comment, add, and restrict permission toggles.',
-        src: '/assets/aistudio/id1_11_00da7415.jpg',
+        src: publicAsset('assets/aistudio/id1_11_00da7415.jpg'),
         isBuiltIn: true,
         createdAt: 12,
       },
@@ -836,7 +838,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Designations & Notifications Drawer',
         caption:
           'Role/designation-level permissions list paired with slide-over notifications panel.',
-        src: '/assets/aistudio/id1_12_57edf720.jpg',
+        src: publicAsset('assets/aistudio/id1_12_57edf720.jpg'),
         isBuiltIn: true,
         createdAt: 13,
       },
@@ -847,7 +849,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'User Workspace & Profile Drawer',
         caption:
           'Standard user portal view with personalized navigation and quick account drawer.',
-        src: '/assets/aistudio/id1_13_5c2daaf6.jpg',
+        src: publicAsset('assets/aistudio/id1_13_5c2daaf6.jpg'),
         isBuiltIn: true,
         createdAt: 14,
       },
@@ -858,7 +860,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'My Projects Status Tracker',
         caption:
           'Personal project list showing budget, timelines, and status labels (At risk, Not Started, Off track, Pending).',
-        src: '/assets/aistudio/id1_14_634cf078.jpg',
+        src: publicAsset('assets/aistudio/id1_14_634cf078.jpg'),
         isBuiltIn: true,
         createdAt: 15,
       },
@@ -947,7 +949,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Connect App UI — 60+ Layouts',
         caption:
           'Interactive mobile prototype covering onboarding, Secret Locker, HR/Employee role selection, OTP & password setup, attendance calendar, task management, and leave editing.',
-        src: '/assets/aistudio/id8v_1_portrait_11bbc41f.mp4',
+        src: publicAsset('assets/aistudio/id8v_1_portrait_11bbc41f.mp4'),
         isBuiltIn: true,
         createdAt: 1,
       },
@@ -958,7 +960,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Firebase Blog App',
         caption:
           'Native Android blog app featuring email/password login, Remember Me, post listing, detail view, creation form, and live confirmation toast.',
-        src: '/assets/aistudio/id6v_1_portrait_489b2e02.mp4',
+        src: publicAsset('assets/aistudio/id6v_1_portrait_489b2e02.mp4'),
         isBuiltIn: true,
         createdAt: 2,
       },
@@ -969,7 +971,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Pokémon Data App (REST API)',
         caption:
           'Fetches and scrolls through 150 Pokémon entries dynamically via REST API integration.',
-        src: '/assets/aistudio/id5v_1_portrait_2cf6dde0.mp4',
+        src: publicAsset('assets/aistudio/id5v_1_portrait_2cf6dde0.mp4'),
         isBuiltIn: true,
         createdAt: 3,
       },
@@ -980,7 +982,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Tip Calculator App',
         caption:
           'Real-time tip and total bill calculation driven by an interactive percentage slider (0%–20%).',
-        src: '/assets/aistudio/id7v_1_portrait_a78a599c.mp4',
+        src: publicAsset('assets/aistudio/id7v_1_portrait_a78a599c.mp4'),
         isBuiltIn: true,
         createdAt: 4,
       },
@@ -1011,7 +1013,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'Time Zone Converter Walkthrough',
         caption:
           'Demo showing light/dark theme toggle, searchable global timezone pickers (Kolkata, Paris, Beirut, Denver, New York), dynamic card management, and synchronized conversion output.',
-        src: '/assets/aistudio/id2v_1_34b8a2d1.mp4',
+        src: publicAsset('assets/aistudio/id2v_1_34b8a2d1.mp4'),
         isBuiltIn: true,
         createdAt: 1,
       },
@@ -1042,7 +1044,7 @@ export const PROJECTS: ProjectItem[] = [
         title: 'MusicFlow Main Library View',
         caption:
           'Tracks view showcasing the scrollable local MP3 library, navigation tabs (Tracks, Album, Playlist, Favorites), theme toggle, and transport controls.',
-        src: '/assets/aistudio/id3_1_d33c06bb.png',
+        src: publicAsset('assets/aistudio/id3_1_d33c06bb.png'),
         isBuiltIn: true,
         createdAt: 1,
       },
