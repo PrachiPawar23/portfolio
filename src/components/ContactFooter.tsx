@@ -165,7 +165,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({
             className="inline-flex items-center gap-1.5 text-[#94a3b8] hover:text-teal-300 transition-colors whitespace-nowrap"
           >
             <Code2 className="h-3.5 w-3.5 text-violet-300" />
-            <span>Angular + SCSS Setup Guide</span>
+            <span>Angular & Tailwind CSS</span>
           </button>
         </div>
       </footer>

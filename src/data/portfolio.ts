@@ -173,10 +173,10 @@ export const PROFILE = {
   name: 'Prachi Minal Pawar',
   shortName: 'Prachi Pawar',
   avatarUrl: '/assets/aistudio/17978398651452_f50047a2.png',
-  kicker: 'Software Engineer · Mumbai, India',
+  kicker: 'Software Engineer · Hyderabad, India',
   headline: 'Building resilient software, automation, and secure systems.',
   summary:
-    'Computer Science and Technology graduate with hands-on experience in full-stack engineering, QA automation frameworks, REST APIs, cloud tooling, and cybersecurity. Focused on shipping maintainable systems across Java, Python, Angular, ReactJS, Spring Boot, and Generative AI.',
+    'Computer Science graduate with hands-on experience in full-stack engineering, QA automation frameworks, REST APIs, cloud tooling, and cybersecurity. Focused on shipping maintainable systems across Java, Python, Angular, ReactJS, Spring Boot, and Generative AI.',
   location: 'Mumbai, Maharashtra',
   phone: '+91 8169389110',
   email: 'prachipawar2705@gmail.com',
@@ -235,7 +235,7 @@ export const HERO_FOCUS_AREAS: HeroFocusArea[] = [
   {
     id: 'qa',
     label: 'QA Automation',
-    shortStack: 'EVE · K6 · Kibana',
+    shortStack: 'API · K6 · Kibana',
     color: '#22d3ee',
     summary:
       'Configuration-driven regression frameworks, Batch Verify abort workflows, Elasticsearch telemetry, and FPR/FNR reporting.',
@@ -300,8 +300,28 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Software Engineer I',
     period: 'Sep 2026 – Present',
     category: 'Professional',
-    featuredTopic: 'Incoming Role',
-    description: '',
+    featuredTopic: 'Java Full-Stack Developement, AWS Cloud, Generative AI',
+    description: `Career Acceleration Program (CAP): Enterprise Billing Application
+                  — Contributed to the Identity and Vendor Governance module, implementing Role-Based Access Control (RBAC) and access management functionalities.
+                  - Worked on account allocation and delegation workflows to support controlled access and vendor account management.
+                  - Applied full-stack development and deployment concepts and enterprise application design principles while collaborating with the team.
+                  
+                  Technical Training
+                  — Completed structured technical training in Java, Spring Boot, Angular, Python, Linux, Git, and AWS.
+                  - Gained hands-on exposure to backend development, REST APIs, application development, and cloud technologies.
+                  - Worked with Docker and foundational CI/CD concepts for application deployment workflows.
+                  - Explored Generative AI integration using LangChain, LangGraph and AI-assisted development tools.`,
+    techStack: [
+      'Java',
+      'Spring Boot',
+      'Angular',
+      'Python',
+      'Linux',
+      'Git',
+      'AWS',
+      'GenAI',
+      'Jenkins',
+    ],
   },
   {
     id: 'idfy',
@@ -310,7 +330,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: 'Automation + Manual QA Engineer',
     period: 'Jan 2026 – Jul 2026',
     category: 'Professional',
-    featuredTopic: 'Merlin GenAI & EVE Automation',
+    featuredTopic: 'EVE Automation, Merlin GenAI & Test Framework Enhancements',
     description:
       'Worked as part of the EVE Automation team at IDfy — an identity verification platform. Delivered 56 tasks across automation development, feature implementation, bug fixes, and sprint planning over 5 sprints (Feb–Jul 2026). Built and extended a Python/Flask-based regression testing framework used for bulk ML service validation. Contributed to Excel/spreadsheet export, Elasticsearch/Kibana integration, Google Chat notifications, Merlin (GenAI schema editor) integration into Devtools, and OpenAPI spec generation migrated to Vertex AI. Also performed manual QA and functional/regression/load testing across 14+ service releases covering 43 ML task types and 36 Verifyre services.',
     techStack: [
@@ -871,7 +891,7 @@ export const PROJECTS: ProjectItem[] = [
     period: 'CAP Project',
     organization: 'Deutsche Bank – Smile Foundation Scholarship',
     summary:
-      'Capstone (CAP) project developed as part of the 4-year Deutsche Bank – Smile Foundation engineering scholarship to monitor and analyze electricity consumption.',
+      'Capstone (CAP) project developed as part of the 4-year Deutsche Bank – Smile Foundation engineering scholarship to understand and analyze electricity consumption.',
     highlights: [
       'Built as a capstone (CAP) deliverable under the Deutsche Bank – Smile Foundation Scholarship program.',
       'Focused on tracking electricity usage patterns and presenting clear consumption visibility for smarter energy awareness.',
@@ -1010,7 +1030,7 @@ export const PROJECTS: ProjectItem[] = [
       'Designed a minimal, distraction-free media library with instant switching between Tracks, Album, Playlist, and Favorites views.',
       'Included integrated playback controls (previous, play/pause, next), scrollable track list, and a light/dark appearance toggle.',
     ],
-    stack: ['Desktop UI', 'Media Playback', 'Theme Toggle', 'Library Management'],
+    stack: ['Android', 'Java', 'Desktop UI', 'Media Playback', 'Theme Toggle'],
     topics: ['UI Architecture', 'Web Design'],
     accent: 'purple',
     visualType: 'musicflow',
@@ -1143,7 +1163,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     id: 'cert-cyber',
     title: 'Cybersecurity Fundamentals',
     issuer: 'Self-Study | Certificate Program',
-    status: 'completed',
+    status: 'in_progress',
     category: 'Security',
   },
   {
@@ -1155,16 +1175,16 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
   },
   {
     id: 'cert-aws-fund',
-    title: 'AWS Fundamentals',
-    issuer: 'AWS Training',
-    status: 'in_progress',
+    title: 'AWS Basics',
+    issuer: 'Udemy | Deloitte Training',
+    status: 'completed',
     category: 'Cloud',
   },
   {
     id: 'cert-linux',
     title: 'Linux Fundamentals',
-    issuer: 'Self-Study',
-    status: 'in_progress',
+    issuer: 'Deloitte Training',
+    status: 'completed',
     category: 'Infrastructure',
   },
   {
@@ -1184,28 +1204,28 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
   {
     id: 'cert-android',
     title: 'Android Development',
-    issuer: 'Online Course',
+    issuer: 'Acmegrade',
     status: 'completed',
     category: 'Mobile',
   },
   {
     id: 'cert-genai',
     title: 'Generative AI',
-    issuer: 'Online Course',
+    issuer: 'Google Cloud | Deloitte Training',
     status: 'completed',
     category: 'AI',
   },
   {
     id: 'cert-web',
     title: 'Website Development',
-    issuer: 'Full Stack',
+    issuer: 'Udemy',
     status: 'completed',
     category: 'Web',
   },
   {
     id: 'cert-design',
     title: 'Logo Creation & Digital Product Design',
-    issuer: 'Creative Design',
+    issuer: 'Udemy',
     status: 'completed',
     category: 'Design',
   },
@@ -1262,14 +1282,6 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     notable: true,
   },
   {
-    title: 'Deloitte USI – Analyst Offer',
-    year: '2025–2026',
-    description:
-      'Received an Analyst opportunity at Deloitte USI, with interest in the Cyber Risk and Security Consulting practice.',
-    category: 'Career',
-    notable: true,
-  },
-  {
     title: 'NetroAegis – Agentic AI Network Defense System',
     year: '2025–2026',
     description:
@@ -1281,7 +1293,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     title: 'QA Automation Internship — IDfy',
     year: 'Feb – Jul 2026',
     description:
-      'Completed a 5-month QA Automation Engineering internship at IDfy. Delivered 56 tasks across 5 sprints: Python/Flask regression framework development, Elasticsearch/Kibana integration, Excel export, Merlin (GenAI) integration, Google Chat notifications, OpenAPI spec migration to Vertex AI, and manual QA across 14+ service releases covering 43+ ML task types.',
+      'Completed a 6-month QA Automation Engineering internship at IDfy. Delivered 56 tasks across 5 sprints: Python/Flask regression framework development, Elasticsearch/Kibana integration, Excel export, Merlin (GenAI) integration, Google Chat notifications, OpenAPI spec migration to Vertex AI, and manual QA across 14+ service releases covering 43+ ML task types.',
     category: 'Career',
     notable: true,
   },
